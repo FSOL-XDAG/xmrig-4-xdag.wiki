@@ -2,43 +2,74 @@
 
 ![x4x_spash](https://user-images.githubusercontent.com/128682335/227436274-10a8321c-7b75-4f70-a304-e7ab34f74e16.png)
 
-[Description of the project goes here.]
+**x4x** is a XMRIG's fork incorporating randomX algorithm variant for mining XDAG, based on the [swordlet project](https://github.com/swordlet/xmrig/tree/xdag) using XMRig 6.18.0.
+
+**x4x** is designed to improve XDAG mining :
+
+* the fees have been set to zero for improving mining and to avoid disconnections to XDAG mining pools, 
+* algorithms other than RandomX have been removed at compilation (CryptoNight, Argon2, KawPow and GhostRider),
+* CUDA and OpenCL support have been removed at compilation too (GPUs are useless to mine XDAG).
 
 ## How to Build
 
 ### Windows
 
 ```bash
-[Command-line instructions for building the project on Windows go here.]
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+<need download prebuild lib for windows>
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
+"c:\Program Files\CMake\bin\cmake.exe" .. -G "Unix Makefiles" -DCMAKE_MAKE_PROGRAM=C:/msys64/mingw64/bin/mingw32-make.exe -DCMAKE_C_COMPILER=C:/msys64/mingw64/bin/x86_64-w64-mingw32-gcc.exe -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
+mingw32-make -j$(nproc)
 ```
 
-For detailed instructions on building Linux, please refer to [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
+Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
 
 
 ### Linux
 
 ```bash
-[Command-line instructions for building the project on Windows go here.]
+sudo apt-get install git build-essential cmake automake libtool autoconf
+cd
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
+./build_deps.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps
+make -j$(nproc)
 ```
 
-For detailed instructions on building Linux, please refer to [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
+Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-linux-b922ad982957).
 
 ### Mac
 
 ```bash
-[Command-line instructions for building the project on Windows go here.]
+cd 
+mkdir github && cd github
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig/build && cd xmrig/scripts
+./build_deps.sh && cd ../build
+cmake .. -DCMAKE_PREFIX_PATH=$(pwd)/../scripts/deps
+make -j$(sysctl -n hw.logicalcpu)
 ```
 
-For detailed instructions on building Linux, please refer to [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
+Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xdag-miner-for-mac-intel-78571a447fa6).
 
 ### HiveOS
 
 ```bash
-[Command-line instructions for building the project on Windows go here.]
+sudo apt-get install git build-essential cmake automake libtool autoconf
+cd tmp
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig/build && cd xmrig/scripts
+./build_deps.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps
+make -j$(nproc)
 ```
 
-For detailed instructions on building Linux, please refer to [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
+Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
 
-## Miscellaneous
+## XDAG project resources
 
-[Other information about the project goes here.]
+* [XDAG main website](https://xdag.io)
+* [XDAG Discord](https://discord.gg/fHE4sJ7NKt)
+* [XDAG Github](https://github.com/XDagger)
+* [FSOL unofficial how-to](https://1to.fr)
