@@ -2,13 +2,11 @@
 
 ![x4x_spash](https://user-images.githubusercontent.com/128682335/227436274-10a8321c-7b75-4f70-a304-e7ab34f74e16.png)
 
-**x4x** is a XMRIG's fork incorporating randomX algorithm variant for mining XDAG, based on the [Swordlet project](https://github.com/swordlet/xmrig/tree/xdag) using XMRig 6.18.0.
+**x4x** is a XMRIG's fork incorporating randomX algorithm variant for mining XDAG, based on the [Swordlet project](https://github.com/swordlet/xmrig/tree/xdag) using [XMRig 6.18.0](https://github.com/xmrig/xmrig/releases/tag/v6.18.0). It's specially designed to improve XDAG mining :
 
-**x4x** is specially designed to improve XDAG mining :
-
-* the fees have been set to zero for improving mining and to avoid disconnections to XDAG mining pools, 
-* algorithms other than RandomX have been removed at compilation (_CryptoNight, Argon2, KawPow and GhostRider_),
-* _CUDA_ and _OpenCL_ support have been removed at compilation too (_GPUs are useless to mine XDAG_).
+* **the fees have been set to zero** for improving mining and to avoid disconnections to XDAG mining pools, 
+* **algorithms other than RandomX have been removed** at compilation (_CryptoNight, Argon2, KawPow and GhostRider_),
+* **_CUDA_ and _OpenCL_ support have been removed** at compilation too (_GPUs are useless to mine XDAG_).
 
 ## How to Build
 
