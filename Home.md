@@ -57,7 +57,7 @@ Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-
 sudo apt-get install git build-essential cmake automake libtool autoconf
 cd tmp
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-mkdir xmrig/build && cd xmrig/scripts
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
 ./build_deps.sh && cd ../build
 cmake .. -DXMRIG_DEPS=scripts/deps
 make -j$(nproc)
