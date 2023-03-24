@@ -43,7 +43,7 @@ Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-x
 cd 
 mkdir github && cd github
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-mkdir xmrig/build && cd xmrig/scripts
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
 ./build_deps.sh && cd ../build
 cmake .. -DCMAKE_PREFIX_PATH=$(pwd)/../scripts/deps
 make -j$(sysctl -n hw.logicalcpu)
