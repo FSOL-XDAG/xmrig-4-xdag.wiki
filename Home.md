@@ -13,6 +13,7 @@
 ### Windows
 
 ```bash
+pacman -S mingw-w64-x86_64-gcc git make
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 <need download prebuild lib for windows>
 mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
