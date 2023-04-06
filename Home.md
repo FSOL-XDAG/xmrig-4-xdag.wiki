@@ -18,7 +18,7 @@ pacman -S mingw-w64-x86_64-gcc git make
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 <need download prebuild lib for windows>
 mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/build
-"c:\Program Files\CMake\bin\cmake.exe" .. -G "Unix Makefiles" -DCMAKE_MAKE_PROGRAM=C:/msys64/mingw64/bin/mingw32-make.exe -DCMAKE_C_COMPILER=C:/msys64/mingw64/bin/x86_64-w64-mingw32-gcc.exe -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
+"c:\Program Files\CMake\bin\cmake.exe" .. -G "Unix Makefiles" -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
 mingw32-make -j$(nproc)
 ```
 
