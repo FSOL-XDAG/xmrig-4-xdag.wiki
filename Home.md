@@ -19,7 +19,7 @@ git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 <need download prebuild lib for windows>
 mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/build
 "c:\Program Files\CMake\bin\cmake.exe" .. -G "Unix Makefiles" -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
-mingw32-make -j$(nproc)
+make -j$(nproc)
 ```
 
 Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
