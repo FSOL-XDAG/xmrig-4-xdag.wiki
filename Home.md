@@ -39,6 +39,33 @@ make -j$(nproc)
 
 Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-linux-b922ad982957).
 
+### HiveOS
+
+```bash
+sudo apt-get install git build-essential cmake automake libtool autoconf
+cd tmp
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
+./build_deps.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps
+make -j$(nproc)
+```
+
+Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
+
+### FreeBSD
+
+```bash
+pkg install git cmake automake libtool autoconf wget
+git clone https://github.com/xmrig/xmrig.git
+mkdir xmrig/build && cd xmrig/scripts
+sh build.uv.sh && sh build.hwloc1.sh && sh build.openssl.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps -DBUILD_STATIC=ON
+make -j$(sysctl -n hw.ncpu)
+```
+
+Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
+
 ### Mac
 
 ```bash
@@ -53,19 +80,6 @@ make -j$(sysctl -n hw.logicalcpu)
 
 Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xdag-miner-for-mac-intel-78571a447fa6).
 
-### HiveOS
-
-```bash
-sudo apt-get install git build-essential cmake automake libtool autoconf
-cd tmp
-git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
-./build_deps.sh && cd ../build
-cmake .. -DXMRIG_DEPS=scripts/deps
-make -j$(nproc)
-```
-
-Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
 
 ## XDAG project resources
 
