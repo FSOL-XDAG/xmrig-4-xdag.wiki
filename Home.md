@@ -57,14 +57,12 @@ Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-x
 
 ```bash
 pkg install git cmake automake libtool autoconf wget
-git clone https://github.com/xmrig/xmrig.git
-mkdir xmrig/build && cd xmrig/scripts
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
 sh build.uv.sh && sh build.hwloc1.sh && sh build.openssl.sh && cd ../build
 cmake .. -DXMRIG_DEPS=scripts/deps -DBUILD_STATIC=ON
 make -j$(sysctl -n hw.ncpu)
 ```
-
-Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
 
 ### Mac
 
