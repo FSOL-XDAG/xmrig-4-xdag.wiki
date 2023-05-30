@@ -66,7 +66,9 @@ make -j$(sysctl -n hw.ncpu)
 
 ### CentOS 8
 
-```sudo dnf install -y epel-release
+```bash
+sudo yum update
+sudo dnf install -y epel-release
 sudo yum config-manager --set-enabled powertools
 sudo dnf install -y git make cmake gcc gcc-c++ libstdc++-static automake libtool autoconf
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
