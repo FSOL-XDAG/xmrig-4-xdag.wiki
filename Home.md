@@ -73,7 +73,6 @@ sudo yum install -y git make cmake3 gcc gcc-c++ libstdc++-static automake libtoo
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 mkdir xmrig-4-xdag/build
 cd xmrig-4-xdag/scripts && ./build_deps.sh && cd ../build
-
 cmake3 .. -DXMRIG_DEPS=scripts/deps
 make -j$(nproc)
 ```
