@@ -64,6 +64,20 @@ cmake .. -DXMRIG_DEPS=scripts/deps -DBUILD_STATIC=ON
 make -j$(sysctl -n hw.ncpu)
 ```
 
+### CentOS 7
+
+```bash
+sudo yum update
+sudo yum install -y epel-release
+sudo yum install -y git make cmake3 gcc gcc-c++ libstdc++-static automake libtool autoconf wget
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build
+cd xmrig-4-xdag/scripts && ./build_deps.sh && cd ../build
+
+cmake3 .. -DXMRIG_DEPS=scripts/deps
+make -j$(nproc)
+```
+
 ### CentOS 8
 
 ```bash
