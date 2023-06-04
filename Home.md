@@ -65,6 +65,7 @@ Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-x
 ### Linux
 
 ```bash
+sudo apt -y update && sudo apt -y upgrade
 sudo apt-get install git build-essential cmake automake libtool autoconf
 cd
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
