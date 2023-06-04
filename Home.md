@@ -10,60 +10,6 @@
 
 ## How to Build
 
-### Windows (MSYS2)
-
-```bash
-pacman -Suy
-pacman -S mingw-w64-x86_64-gcc git make
-git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-<need download prebuild lib for windows>
-mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/build
-"c:\Program Files\CMake\bin\cmake.exe" .. -G "Unix Makefiles" -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
-make -j$(nproc)
-```
-
-Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
-
-
-### Linux
-
-```bash
-sudo apt-get install git build-essential cmake automake libtool autoconf
-cd
-git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
-./build_deps.sh && cd ../build
-cmake .. -DXMRIG_DEPS=scripts/deps
-make -j$(nproc)
-```
-
-Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-linux-b922ad982957).
-
-### HiveOS
-
-```bash
-sudo apt-get install git build-essential cmake automake libtool autoconf
-cd tmp
-git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
-./build_deps.sh && cd ../build
-cmake .. -DXMRIG_DEPS=scripts/deps
-make -j$(nproc)
-```
-
-Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
-
-### FreeBSD
-
-```bash
-pkg install git cmake automake libtool autoconf wget
-git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
-mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
-sh build.uv.sh && sh build.hwloc1.sh && sh build.openssl.sh && cd ../build
-cmake .. -DXMRIG_DEPS=scripts/deps -DBUILD_STATIC=ON
-make -j$(sysctl -n hw.ncpu)
-```
-
 ### CentOS 7
 
 ```bash
@@ -91,6 +37,45 @@ cmake .. -DXMRIG_DEPS=scripts/deps
 make -j$(nproc)
 ```
 
+### FreeBSD
+
+```bash
+pkg install git cmake automake libtool autoconf wget
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
+sh build.uv.sh && sh build.hwloc1.sh && sh build.openssl.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps -DBUILD_STATIC=ON
+make -j$(sysctl -n hw.ncpu)
+```
+
+### HiveOS
+
+```bash
+sudo apt-get install git build-essential cmake automake libtool autoconf
+cd tmp
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
+./build_deps.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps
+make -j$(nproc)
+```
+
+Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
+
+### Linux
+
+```bash
+sudo apt-get install git build-essential cmake automake libtool autoconf
+cd
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
+./build_deps.sh && cd ../build
+cmake .. -DXMRIG_DEPS=scripts/deps
+make -j$(nproc)
+```
+
+Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-linux-b922ad982957).
+
 ### Mac
 
 ```bash
@@ -105,6 +90,19 @@ make -j$(sysctl -n hw.logicalcpu)
 
 Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xdag-miner-for-mac-intel-78571a447fa6).
 
+### Windows (MSYS2)
+
+```bash
+pacman -Suy
+pacman -S mingw-w64-x86_64-gcc git make
+git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
+<need download prebuild lib for windows>
+mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/build
+"c:\Program Files\CMake\bin\cmake.exe" .. -G "Unix Makefiles" -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
+make -j$(nproc)
+```
+
+Detailed instructions in [this Medium article](https://medium.com/@fsol/compile-xmrig-miner-for-windows-4ae98b456df).
 
 ## XDAG project resources
 
