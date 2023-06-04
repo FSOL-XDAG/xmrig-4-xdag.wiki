@@ -94,8 +94,8 @@ make -j$(nproc)
 ### Mac
 
 ```bash
-cd 
-mkdir github && cd github
+brew update && brew upgrade
+cd
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
 ./build_deps.sh && cd ../build
