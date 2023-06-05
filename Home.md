@@ -48,21 +48,24 @@ cmake .. -DXMRIG_DEPS=scripts/deps -DBUILD_STATIC=ON
 make -j$(sysctl -n hw.ncpu)
 ```
 
-### HiveOS
+### HiveOS (Ubuntu 18.04)
 
 ```bash
+miner stop
+sudo apt -y update && sudo apt -y upgrade
 sudo apt-get install git build-essential cmake automake libtool autoconf
-cd tmp
+cd
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
 ./build_deps.sh && cd ../build
 cmake .. -DXMRIG_DEPS=scripts/deps
 make -j$(nproc)
+miner start
 ```
 
 Detailed instructions in [this Medium article](https://medium.com/@fsol/mining-xdag-on-hiveos-d274485e3e10).
 
-### Linux
+### Linux (Ubuntu 20.04 and above)
 
 ```bash
 sudo apt -y update && sudo apt -y upgrade
