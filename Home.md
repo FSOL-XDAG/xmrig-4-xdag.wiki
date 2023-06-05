@@ -40,6 +40,8 @@ make -j$(nproc)
 ### FreeBSD
 
 ```bash
+freebsd-update fetch install
+pkg update && pkg upgrade
 pkg install git cmake automake libtool autoconf wget
 git clone https://github.com/FSOL-XDAG/xmrig-4-xdag.git
 mkdir xmrig-4-xdag/build && cd xmrig-4-xdag/scripts
